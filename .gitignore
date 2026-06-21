@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local work areas
+tmp/
+dist/
+work/
+output/
+
+# Private or generated App Inventor projects
+*.aia
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
